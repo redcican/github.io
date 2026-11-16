@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-09",
+  "updated": "2026-11-16",
   "items": [
     {
       "title": "A self-consistent physics-informed neural network paradigm for sloshing analysis",
@@ -137,7 +137,7 @@
       "type": "journal",
       "doi": "10.1016/j.cie.2026.112286",
       "url": "https://doi.org/10.1016/j.cie.2026.112286",
-      "citations": 0,
+      "citations": 1,
       "thumb": "images/thumbs/10-1016-j-cie-2026-112286.svg"
     },
     {
@@ -612,7 +612,7 @@
       "type": "journal",
       "doi": "10.1007/s00158-025-03984-2",
       "url": "https://doi.org/10.1007/s00158-025-03984-2",
-      "citations": 23,
+      "citations": 25,
       "thumb": "images/thumbs/10-1007-s00158-025-03984-2.svg"
     },
     {
@@ -628,7 +628,7 @@
       "type": "journal",
       "doi": "10.1007/s00170-024-14219-x",
       "url": "https://doi.org/10.1007/s00170-024-14219-x",
-      "citations": 7,
+      "citations": 8,
       "code": "https://github.com/redcican/Surrogate-gradient-methods",
       "abstract": "Abstract In many industrial applications, data-driven models are more and more commonly employed as an alternative to classical analytical descriptions or simulations. In particular, such models are often used to predict the outcome of an industrial process with respect to specific quality characteristics from both observed process parameters and control variables. A major step in proceeding from purely predictive to prescriptive analytics, i.e., towards leveraging data-driven models for process optimization, consists of, for given process parameters, determining control variable values such that the output quality improves according to the process model. This task naturally leads to a constrained optimization problem for data-driven prediction algorithms. In many cases, however, the best available models suffer from a lack of regularity: methods such as gradient boosting or random forests are generally non-differentiable and might even exhibit discontinuities. The optimization of these models would therefore require the use of derivative-free techniques. Here, we discuss the use of alternative, independently trained differentiable machine learning models as a surrogate during the optimization procedure. While these alternatives are generally less accurate representations of the actual process, the possibility of employing derivative-based optimization methods provides major advantages in terms of computational performance. Using classical benchmarks as well as a real-world dataset obtained from an industrial environment, we demonstrate that these advantages can outweigh the additional model error, especially in real-time applications.",
       "thumb": "images/thumbs/10-1007-s00170-024-14219-x.svg"

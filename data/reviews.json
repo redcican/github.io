@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-31",
+  "updated": "2026-11-16",
   "items": [
     {
       "group": "issn:0956-5515",
@@ -26,10 +26,10 @@
       "group": "issn:0950-7051",
       "journal": "Knowledge-Based Systems",
       "publisher": "Elsevier, Inc.",
-      "count": 7,
+      "count": 8,
       "years": "2026",
       "by_year": {
-        "2026": 7
+        "2026": 8
       }
     },
     {
