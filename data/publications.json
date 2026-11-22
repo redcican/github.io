@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-22",
   "items": [
     {
       "title": "A self-consistent physics-informed neural network paradigm for sloshing analysis",
@@ -101,7 +101,7 @@
       "type": "journal",
       "doi": "10.1016/j.cor.2026.107645",
       "url": "https://doi.org/10.1016/j.cor.2026.107645",
-      "citations": 1,
+      "citations": 2,
       "thumb": "images/thumbs/10-1016-j-cor-2026-107645.svg"
     },
     {
@@ -137,7 +137,7 @@
       "type": "journal",
       "doi": "10.1016/j.cie.2026.112286",
       "url": "https://doi.org/10.1016/j.cie.2026.112286",
-      "citations": 1,
+      "citations": 2,
       "thumb": "images/thumbs/10-1016-j-cie-2026-112286.svg"
     },
     {
@@ -382,7 +382,7 @@
       "type": "journal",
       "doi": "10.1109/tevc.2026.3721299",
       "url": "https://doi.org/10.1109/tevc.2026.3721299",
-      "citations": 0,
+      "citations": 1,
       "thumb": "images/thumbs/10-1109-tevc-2026-3721299.svg",
       "abstract": "Current methods that use large language models to evolve heuristics for combinatorial optimization converge toward a single best algorithm or a small set of trade-off solutions. When the problem distribution shifts, these methods require expensive re-adaptation and their performance degrades. Here, we propose a quality-diversity evolutionary framework that maintains a structured archive of diverse heuristics, where each is specialized for a particular class of problem instances. A large language model serves as the variation operator within the evolutionary loop. Shapley additive explanations on abstract syntax tree features play a dual role in this framework: they guide the mutation prompts toward productive code modifications, and they extract the behavioral descriptors that organize the archive. An online selector then retrieves the best-matched heuristic for each new unseen instance. We evaluate the approach on vehicle routing, traveling salesman, and job shop scheduling problems under static, perturbed, stochastic, and dynamic conditions. The archive coverage provides inherent robustness to distributional shift, whereas single-heuristic baselines and neural solvers degrade considerably. The resulting heuristic library is interpretable, since each archive cell contains readable code at known feature coordinates."
     },
@@ -475,7 +475,7 @@
       "type": "conference",
       "doi": "10.1145/3785706.3785770",
       "url": "https://doi.org/10.1145/3785706.3785770",
-      "citations": 0,
+      "citations": 1,
       "abstract": "In the era of digital economy, the development of computer technology has driven the digital construction of the logistics industry, making the logistics system more intelligent and providing strong technical support and efficiency improvement for the logistics industry. As an important manifestation of new quality productivity, digital economy directly affects the high-quality development of logistics industry. This paper selects the panel data of 31 provinces in China from 2011 to 2023 to analyze the interactive relationship between digital economy and the high-quality development of logistics industry from the two aspects of digital industrialization and industrial digitalization. It shows that the current digital industrialization and industrial digitalization have a relatively obvious impact on the high-quality development of logistics industry. The impact of digital industrialization and industrial digitalization on the high quality of logistics industry has obviously different fluctuation phenomena.",
       "added": "2026-10-16",
       "thumb": "images/thumbs/10-1145-3785706-3785770.svg"
@@ -538,7 +538,7 @@
       "type": "journal",
       "doi": "10.1016/j.wpi.2025.102380",
       "url": "https://doi.org/10.1016/j.wpi.2025.102380",
-      "citations": 8,
+      "citations": 11,
       "added": "2026-10-16",
       "thumb": "images/thumbs/10-1016-j-wpi-2025-102380.svg"
     },
@@ -558,7 +558,7 @@
       "type": "journal",
       "doi": "10.1038/s41598-025-10371-w",
       "url": "https://doi.org/10.1038/s41598-025-10371-w",
-      "citations": 5,
+      "citations": 6,
       "abstract": "On-demand food delivery services are a rapidly expanding sector within the logistics industry, yet optimizing delivery routes in real-time remains a significant challenge, particularly in high-demand and complex environments. This gap hinders operational efficiency and customer satisfaction, highlighting the need for advanced decision-making frameworks. In response, we propose a multi-agent system (MAS) using the Belief-Desire-Intention (BDI) framework to enhance delivery efficiency. Our dynamic model simulates interactions between platforms, riders, and shops, utilizing Monte Carlo Tree Search (MCTS) and Insertion Heuristic methodologies to optimize routes. Through simulations of varying complexity, we demonstrate that MCTS outperforms the Insertion Heuristic, especially in complex scenarios, by effectively managing multiple objectives and maintaining high service quality. These results indicate that advanced intention scheduling methods like MCTS can significantly improve real-time decision-making, thereby enhancing both customer satisfaction and operational efficiency in high-demand delivery contexts.",
       "thumb": "images/thumbs/10-1038-s41598-025-10371-w.svg"
     },
@@ -645,7 +645,7 @@
       "type": "journal",
       "doi": "10.3390/met12010001",
       "url": "https://doi.org/10.3390/met12010001",
-      "citations": 72,
+      "citations": 75,
       "abstract": "This paper presents an approach for the application of machine learning in the prediction and understanding of casting surface related defects. The manner by which production data from a steel and cast iron foundry can be used to create models for predicting casting surface related defect is demonstrated. The data used for the model creation were collected from a medium-sized steel and cast iron foundry in which components ranging from 1 to 100 kg in weight are produced from wear and heat resistant cast iron and steel materials. This includes all production-relevant data from the melting and casting process, as well as from the mold production, the sand preparation and component quality related data from the quality management department. The data are tethered together with each other, the information regarding the identity and number of components that resulted in scrap due to the casting surface defect metal penetrations was added to the dataset. Six different machine learning algorithms were trained and an interpretation of the models outputs was accomplished with the application of the SHAP framework.",
       "thumb": "images/thumbs/10-3390-met12010001.svg"
     },
@@ -658,7 +658,7 @@
       "type": "preprint",
       "doi": null,
       "url": "https://publons.com/wos-op/publon/68056201/",
-      "citations": 33,
+      "citations": 35,
       "added": "2026-10-16",
       "thumb": "images/thumbs/interpretation-of-multi-label-classification-models-using-sh.svg"
     }

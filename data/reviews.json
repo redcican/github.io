@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-22",
   "items": [
     {
       "group": "issn:0956-5515",
@@ -16,10 +16,10 @@
       "group": "issn:1568-4946",
       "journal": "Applied Soft Computing",
       "publisher": "Elsevier, Inc.",
-      "count": 8,
+      "count": 9,
       "years": "2026",
       "by_year": {
-        "2026": 8
+        "2026": 9
       }
     },
     {
@@ -36,10 +36,10 @@
       "group": "issn:0952-1976",
       "journal": "Engineering Applications of Artificial Intelligence",
       "publisher": "Elsevier, Inc.",
-      "count": 4,
+      "count": 5,
       "years": "2026",
       "by_year": {
-        "2026": 4
+        "2026": 5
       }
     },
     {
@@ -115,6 +115,16 @@
       }
     },
     {
+      "group": "issn:2589-0042",
+      "journal": "iScience",
+      "publisher": "Elsevier, Inc.",
+      "count": 2,
+      "years": "2026",
+      "by_year": {
+        "2026": 2
+      }
+    },
+    {
       "group": "issn:2522-0136",
       "journal": "Advanced Composites and Hybrid Materials",
       "publisher": "Springer Nature",
@@ -177,16 +187,6 @@
     {
       "group": "issn:2590-1230",
       "journal": "Results in Engineering",
-      "publisher": "Elsevier, Inc.",
-      "count": 1,
-      "years": "2026",
-      "by_year": {
-        "2026": 1
-      }
-    },
-    {
-      "group": "issn:2589-0042",
-      "journal": "iScience",
       "publisher": "Elsevier, Inc.",
       "count": 1,
       "years": "2026",
