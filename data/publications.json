@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-23",
   "items": [
     {
       "title": "A self-consistent physics-informed neural network paradigm for sloshing analysis",
@@ -538,7 +538,7 @@
       "type": "journal",
       "doi": "10.1016/j.wpi.2025.102380",
       "url": "https://doi.org/10.1016/j.wpi.2025.102380",
-      "citations": 11,
+      "citations": 12,
       "added": "2026-10-16",
       "thumb": "images/thumbs/10-1016-j-wpi-2025-102380.svg"
     },
