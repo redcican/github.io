@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-30",
   "items": [
     {
       "group": "issn:0956-5515",
       "journal": "Journal of Intelligent Manufacturing",
       "publisher": "Springer Nature",
-      "count": 36,
+      "count": 38,
       "years": "2025–2026",
       "by_year": {
         "2025": 24,
-        "2026": 12
+        "2026": 14
       }
     },
     {
@@ -26,10 +26,10 @@
       "group": "issn:0950-7051",
       "journal": "Knowledge-Based Systems",
       "publisher": "Elsevier, Inc.",
-      "count": 8,
+      "count": 9,
       "years": "2026",
       "by_year": {
-        "2026": 8
+        "2026": 9
       }
     },
     {

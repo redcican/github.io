@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "items": [
     {
       "title": "A self-consistent physics-informed neural network paradigm for sloshing analysis",
@@ -518,7 +518,7 @@
       "type": "journal",
       "doi": "10.1007/s40819-025-01988-6",
       "url": "https://doi.org/10.1007/s40819-025-01988-6",
-      "citations": 5,
+      "citations": 6,
       "added": "2026-10-16",
       "thumb": "images/thumbs/10-1007-s40819-025-01988-6.svg"
     },
@@ -558,7 +558,7 @@
       "type": "journal",
       "doi": "10.1038/s41598-025-10371-w",
       "url": "https://doi.org/10.1038/s41598-025-10371-w",
-      "citations": 6,
+      "citations": 5,
       "abstract": "On-demand food delivery services are a rapidly expanding sector within the logistics industry, yet optimizing delivery routes in real-time remains a significant challenge, particularly in high-demand and complex environments. This gap hinders operational efficiency and customer satisfaction, highlighting the need for advanced decision-making frameworks. In response, we propose a multi-agent system (MAS) using the Belief-Desire-Intention (BDI) framework to enhance delivery efficiency. Our dynamic model simulates interactions between platforms, riders, and shops, utilizing Monte Carlo Tree Search (MCTS) and Insertion Heuristic methodologies to optimize routes. Through simulations of varying complexity, we demonstrate that MCTS outperforms the Insertion Heuristic, especially in complex scenarios, by effectively managing multiple objectives and maintaining high service quality. These results indicate that advanced intention scheduling methods like MCTS can significantly improve real-time decision-making, thereby enhancing both customer satisfaction and operational efficiency in high-demand delivery contexts.",
       "thumb": "images/thumbs/10-1038-s41598-025-10371-w.svg"
     },
