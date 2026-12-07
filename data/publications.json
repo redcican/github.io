@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "title": "Fairness-constrained multi-objective causal optimization: Learning Pareto-optimal treatment policies with equity guarantees from observational healthcare data",
+      "authors": [
+        "Shikun Chen",
+        "Longjin Lv"
+      ],
+      "venue": "International Journal of Approximate Reasoning",
+      "year": 2026,
+      "date": "2026-12-02",
+      "type": "journal",
+      "doi": "10.1016/j.ijar.2026.109889",
+      "url": "https://doi.org/10.1016/j.ijar.2026.109889",
+      "citations": 0,
+      "abstract": "",
+      "added": "2026-12-07"
+    },
     {
       "title": "A self-consistent physics-informed neural network paradigm for sloshing analysis",
       "authors": [
@@ -101,7 +117,7 @@
       "type": "journal",
       "doi": "10.1016/j.cor.2026.107645",
       "url": "https://doi.org/10.1016/j.cor.2026.107645",
-      "citations": 2,
+      "citations": 3,
       "thumb": "images/thumbs/10-1016-j-cor-2026-107645.svg"
     },
     {
@@ -205,7 +221,7 @@
       "type": "journal",
       "doi": "10.3389/fimmu.2026.1856163",
       "url": "https://doi.org/10.3389/fimmu.2026.1856163",
-      "citations": 1,
+      "citations": 2,
       "abstract": "Introduction The bone marrow immune microenvironment (BMME) shapes treatment response in multiple myeloma (MM), yet routine diagnostic workup primarily assesses tumor burden rather than immune competence. We developed ImmunoCast-MM, a cross-modal deep learning framework that extracts immunologically relevant signals from two examinations routinely performed at diagnosis: Wright–Giemsa-stained bone marrow aspirate smears and whole-body 18 F-FDG PET/CT. Methods The cytomorphology branch used DinoBloom embeddings to classify individual cells across five hierarchical levels. The PET/CT branch generated a multi-organ inflammation fingerprint from tumor, spleen, lymph node, and diffuse bone marrow compartments. A contrastive fusion module aligned the two imaging modalities with a flow cytometry reference panel and generated an Immune Dysfunction Index (IDI) along a learned effector–suppressor axis. ImmunoCast-MM was evaluated retrospectively in 243 patients with newly diagnosed MM. Associations with flow cytometric measurements, progression-free survival, and daratumumab response were assessed, with adjustment for International Staging System stage, cytogenetic risk, and age. Results On a held-out validation subset, decoded cytomorphologic indices correlated with matched flow cytometric fractions, with Spearman ρ values of 0.68–0.81 across three decoded index–panel pairs; all Benjamini–Hochberg-adjusted (p) values were (<0.001). Unsupervised clustering of the fused embeddings identified immune-competent and immune-exhausted archetypes that differed in progression-free survival and response to daratumumab. Separately, adding the IDI to conventional risk markers increased the concordance index from 0.58 to 0.75 ((p<0.001)) and improved the area under the receiver operating characteristic curve for daratumumab response from 0.55 to 0.81 ((p<0.001)). Discussion ImmunoCast-MM reframes two standard diagnostic examinations as non-invasive profilers of the BMME. The framework may support risk assessment and immunotherapy stratification, particularly in centers without access to high-dimensional flow cytometry.",
       "added": "2026-10-16",
       "locked": [
@@ -280,7 +296,7 @@
       "type": "journal",
       "doi": "10.1007/s00170-026-18199-y",
       "url": "https://doi.org/10.1007/s00170-026-18199-y",
-      "citations": 0,
+      "citations": 1,
       "added": "2026-10-16",
       "thumb": "images/thumbs/10-1007-s00170-026-18199-y.svg"
     },
@@ -300,7 +316,7 @@
       "type": "journal",
       "doi": "10.3389/fonc.2026.1790130",
       "url": "https://doi.org/10.3389/fonc.2026.1790130",
-      "citations": 1,
+      "citations": 2,
       "abstract": "hybridization remains expensive and inaccessible in many clinical settings. Prior studies have established that specific chromosomal alterations correlate with distinct plasma cell morphological features. This suggests that visual analysis of bone marrow aspirate (BMA) smears could enable genetic risk prediction. We developed a computational framework that predicts high-risk cytogenetic status directly from digitized BMA smear images. Our approach employs DinoBloom, an established hematology-specific vision transformer pretrained on bone marrow and peripheral blood cell images, to extract morphological features from individual plasma cells. These embeddings are aggregated through attention-based multiple instance learning, which requires only patient-level labels rather than cell-by-cell annotations. The attention mechanism identifies which cells drive each prediction and links morphological phenotypes to genetic subtypes. Evaluated on a multi-center MM cohort with matched genetic results, the model achieved area under the curve values ranging from 0.76 to 0.85 across multiple cytogenetic markers. Attention maps highlighted plasmablastic features in high-risk predictions and mature plasma cell characteristics in standard-risk cases, consistent with established morphology-genetics correlations. This approach offers a rapid, cost-effective screening tool that could extend genetic risk stratification to resource-limited settings.",
       "added": "2026-10-16",
       "thumb": "images/thumbs/10-3389-fonc-2026-1790130.svg"
@@ -382,7 +398,7 @@
       "type": "journal",
       "doi": "10.1109/tevc.2026.3721299",
       "url": "https://doi.org/10.1109/tevc.2026.3721299",
-      "citations": 1,
+      "citations": 2,
       "thumb": "images/thumbs/10-1109-tevc-2026-3721299.svg",
       "abstract": "Current methods that use large language models to evolve heuristics for combinatorial optimization converge toward a single best algorithm or a small set of trade-off solutions. When the problem distribution shifts, these methods require expensive re-adaptation and their performance degrades. Here, we propose a quality-diversity evolutionary framework that maintains a structured archive of diverse heuristics, where each is specialized for a particular class of problem instances. A large language model serves as the variation operator within the evolutionary loop. Shapley additive explanations on abstract syntax tree features play a dual role in this framework: they guide the mutation prompts toward productive code modifications, and they extract the behavioral descriptors that organize the archive. An online selector then retrieves the best-matched heuristic for each new unseen instance. We evaluate the approach on vehicle routing, traveling salesman, and job shop scheduling problems under static, perturbed, stochastic, and dynamic conditions. The archive coverage provides inherent robustness to distributional shift, whereas single-heuristic baselines and neural solvers degrade considerably. The resulting heuristic library is interpretable, since each archive cell contains readable code at known feature coordinates."
     },
@@ -612,7 +628,7 @@
       "type": "journal",
       "doi": "10.1007/s00158-025-03984-2",
       "url": "https://doi.org/10.1007/s00158-025-03984-2",
-      "citations": 25,
+      "citations": 26,
       "thumb": "images/thumbs/10-1007-s00158-025-03984-2.svg"
     },
     {
@@ -645,7 +661,7 @@
       "type": "journal",
       "doi": "10.3390/met12010001",
       "url": "https://doi.org/10.3390/met12010001",
-      "citations": 75,
+      "citations": 77,
       "abstract": "This paper presents an approach for the application of machine learning in the prediction and understanding of casting surface related defects. The manner by which production data from a steel and cast iron foundry can be used to create models for predicting casting surface related defect is demonstrated. The data used for the model creation were collected from a medium-sized steel and cast iron foundry in which components ranging from 1 to 100 kg in weight are produced from wear and heat resistant cast iron and steel materials. This includes all production-relevant data from the melting and casting process, as well as from the mold production, the sand preparation and component quality related data from the quality management department. The data are tethered together with each other, the information regarding the identity and number of components that resulted in scrap due to the casting surface defect metal penetrations was added to the dataset. Six different machine learning algorithms were trained and an interpretation of the models outputs was accomplished with the application of the SHAP framework.",
       "thumb": "images/thumbs/10-3390-met12010001.svg"
     },

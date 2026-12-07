@@ -1,5 +1,5 @@
 {
-  "count": 37,
+  "count": 33,
   "items": [
     {
       "title": "Hierarchical process-level generative reward modeling with adaptive long-horizon reasoning for robust LLM alignment",
@@ -29,12 +29,6 @@
       "title": "Calibrated inverse identification for nonlinear and fractional-order dynamical systems",
       "year": "2026",
       "publication": "Communications in Nonlinear Science and Numerical Simulation, 110801, 2026",
-      "status": "listed"
-    },
-    {
-      "title": "Multimodal AI reading of genetic complexity and residual marrow composition in acute promyelocytic leukemia",
-      "year": "2026",
-      "publication": "Frontiers in Immunology 17, 1933105, 2026",
       "status": "listed"
     },
     {
@@ -68,12 +62,6 @@
       "status": "listed"
     },
     {
-      "title": "Development of Multifunctional Nanomaterials for Advanced Theranostic Applications in Skin Cancer",
-      "year": "2026",
-      "publication": "Journal of Materials Chemistry B, 2026",
-      "status": "listed"
-    },
-    {
       "title": "Decomposition-Based Zeroing Neural Dynamics for Real-Time Pareto Tracking in Time-Varying Multi-Objective Optimization",
       "year": "2026",
       "publication": "Journal of the Franklin Institute, 108884, 2026",
@@ -83,12 +71,6 @@
       "title": "Height-aware attention for industrial defect detection: co-designing imaging and deep networks for rubber–metal bushings",
       "year": "2026",
       "publication": "Scientific Reports, 2026",
-      "status": "listed"
-    },
-    {
-      "title": "Cross-modal fusion of cytomorphology and 18F-FDG PET/CT for non-invasive bone marrow immune microenvironment decoding in multiple myeloma",
-      "year": "2026",
-      "publication": "Frontiers in Immunology 17, 1856163, 2026",
       "status": "listed"
     },
     {
@@ -113,12 +95,6 @@
       "title": "Self-supervised vision-language learning with uncertainty-guided strategic annotation for minimal-annotation defect detection",
       "year": "2026",
       "publication": "Computers & Industrial Engineering 214, 111898, 2026",
-      "status": "listed"
-    },
-    {
-      "title": "Morphology-based cytogenetic risk prediction in multiple myeloma from bone marrow smears",
-      "year": "2026",
-      "publication": "Frontiers in Oncology 16, 1790130, 2026",
       "status": "listed"
     },
     {
@@ -224,5 +200,5 @@
       "status": "listed"
     }
   ],
-  "updated": "2026-10-19"
+  "updated": "2026-12-07"
 }
