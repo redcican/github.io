@@ -108,13 +108,41 @@ def abstract_text(inv):
     return " ".join(word for _, word in pos)
 
 
+def _tokens(name):
+    return {t for t in re.split(r"[^a-z]+", (name or "").lower()) if len(t) > 1}
+
+
+def openalex_authors(w):
+    """Author names as printed on the paper.
+
+    OpenAlex sometimes attaches a byline slot to the wrong person (e.g. a paper by
+    "Shikun Chen, Longjin Lv" came back as "Longjin Lv, Longjin Lv"). The raw byline
+    name is kept in raw_author_name, so when it shares no name part with the
+    disambiguated display_name, trust the raw name instead.
+    """
+    out = []
+    for a in w.get("authorships", []):
+        disp = (a.get("author") or {}).get("display_name") or ""
+        raw = (a.get("raw_author_name") or "").strip()
+        name = disp
+        if raw and (not disp or not (_tokens(raw) & _tokens(disp))):
+            name = raw
+        name = ALIASES.get(name, name)
+        if name and name not in out:
+            out.append(name)
+    return out
+
+
+def bad_authors(authors):
+    return not authors or len(set(authors)) != len(authors)
+
+
 def from_openalex(w):
     doi = (w.get("doi") or "").replace("https://doi.org/", "").lower() or None
     src = val(w, "primary_location", "source") or {}
     p = {
         "title": w.get("title") or w.get("display_name") or "",
-        "authors": [ALIASES.get(a["author"]["display_name"], a["author"]["display_name"])
-                    for a in w.get("authorships", [])],
+        "authors": openalex_authors(w),
         "venue": src.get("display_name") or val(w, "primary_location", "raw_source_name") or "",
         "year": w.get("publication_year"),
         "date": w.get("publication_date"),
@@ -198,7 +226,7 @@ def sync_publications():
         for f, v in p.items():
             if f in locked or v in (None, "", []):
                 continue
-            if f == "citations" or not cur.get(f):
+            if f == "citations" or not cur.get(f) or (f == "authors" and bad_authors(cur[f])):
                 cur[f] = v
     added += merge_scholar(items)
     items.sort(key=lambda p: (p.get("date") or str(p.get("year") or "")), reverse=True)
