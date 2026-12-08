@@ -20,7 +20,7 @@
     {
       "title": "An uncertainty-guided perception, reasoning, and action agent for text recognition in degraded documents",
       "authors": [
-        "Longjin Lv",
+        "Shikun Chen",
         "Longjin Lv"
       ],
       "venue": "Pattern Recognition",
@@ -32,7 +32,10 @@
       "citations": 0,
       "abstract": "",
       "added": "2026-12-08",
-      "source": "scholar"
+      "source": "scholar",
+      "locked": [
+        "authors"
+      ]
     },
     {
       "title": "A self-consistent physics-informed neural network paradigm for sloshing analysis",
