@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
       "title": "Fairness-constrained multi-objective causal optimization: Learning Pareto-optimal treatment policies with equity guarantees from observational healthcare data",
@@ -16,6 +16,23 @@
       "citations": 0,
       "abstract": "",
       "added": "2026-12-07"
+    },
+    {
+      "title": "An uncertainty-guided perception, reasoning, and action agent for text recognition in degraded documents",
+      "authors": [
+        "Longjin Lv",
+        "Longjin Lv"
+      ],
+      "venue": "Pattern Recognition",
+      "year": 2026,
+      "date": "2026-12-01",
+      "type": "journal",
+      "doi": "10.1016/j.patcog.2026.115408",
+      "url": "https://doi.org/10.1016/j.patcog.2026.115408",
+      "citations": 0,
+      "abstract": "",
+      "added": "2026-12-08",
+      "source": "scholar"
     },
     {
       "title": "A self-consistent physics-informed neural network paradigm for sloshing analysis",

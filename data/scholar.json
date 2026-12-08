@@ -1,6 +1,18 @@
 {
-  "count": 33,
+  "count": 35,
   "items": [
+    {
+      "title": "Fairness-constrained multi-objective causal optimization: learning Pareto-optimal treatment policies with equity guarantees from observational healthcare data",
+      "year": "2026",
+      "publication": "International Journal of Approximate Reasoning, 109889, 2026",
+      "status": "listed"
+    },
+    {
+      "title": "An uncertainty-guided perception, reasoning, and action agent for text recognition in degraded documents",
+      "year": "2026",
+      "publication": "Pattern Recognition, 115408, 2026",
+      "status": "added"
+    },
     {
       "title": "Hierarchical process-level generative reward modeling with adaptive long-horizon reasoning for robust LLM alignment",
       "year": "2026",
@@ -200,5 +212,5 @@
       "status": "listed"
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
